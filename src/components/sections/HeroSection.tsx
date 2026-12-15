@@ -25,7 +25,7 @@ export function HeroSection() {
             <div className="inline-flex items-center gap-2 rounded-full border border-obsidian-border bg-obsidian-surface px-3.5 py-1.5">
               <span className="h-2 w-2 rounded-full bg-sage-light" />
               <span className="font-mono text-xs tracking-wider text-sand">
-                LUSAKA · CONNECTED OPERATIONS &amp; FIELD TECH
+                NDOLA · CONNECTED OPERATIONS &amp; FIELD TECH
               </span>
             </div>
 
